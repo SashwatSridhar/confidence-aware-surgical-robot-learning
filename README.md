@@ -5,7 +5,7 @@ Name: Sashwat Sridhar
 
 ![Robot tool tip following a route in the simulator](figures/01_simulator_routes.png)
 
-## The idea in plain language
+## The idea 
 
 Surgical robots learn from examples. The best examples come from the robot itself, but they are hard to collect. Public surgical videos are everywhere, but they do not record the robot's movements, so the movements have to be estimated from the video. Some of those estimates are good and some are not. A recent method called SurgVIL trusts every estimate equally.
 
@@ -33,7 +33,7 @@ If the system says 92 percent, it means we expect about 92 out of 100 actions li
 
 The full write up, with the statistics and every limit, is in [`report/Medical_Robotics_Final_Report.pdf`](report/Medical_Robotics_Final_Report.pdf).
 
-## Limits, stated plainly
+## Limitations
 
 * The keypoints are SurgPose annotations with added noise, not output from a detector we trained.
 * Actions are 3D translation only. There is no wrist rotation and no gripper.
