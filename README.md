@@ -1,7 +1,7 @@
 # Confidence Aware Learning from Surgical Video
 
 Course project for EEE 598, Medical Robotics, at Arizona State University (Professor Shan Lin).
-Team: Sashwat Sridhar and Jaya Chandra Akunuri.
+Name: Sashwat Sridhar 
 
 ![Robot tool tip following a route in the simulator](figures/01_simulator_routes.png)
 
